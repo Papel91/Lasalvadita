@@ -1,0 +1,8 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "SQL_CONNECTION_STRING": "Driver={ODBC Driver 17 for SQL Server};Server=tcp:server-laagendita.database.windows.net;Database=LaAgendita-sql-Prod;Uid=CloudSAf9c10138;Pwd=ServerLaS@lvadita2026!;"
+  }
+}
